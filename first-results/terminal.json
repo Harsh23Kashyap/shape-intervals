@@ -1,0 +1,13 @@
+{
+  "state": "complete",
+  "fits": 20,
+  "test_design_appearances": 3840,
+  "intervals": 61440,
+  "finished_utc": "2026-12-16T04:31:47Z",
+  "files": {
+    "started.json": "085e07b48389d1e26f6d3913efe128b654b00b451d99b0edba296c976d569eed",
+    "runs.json": "2255553da2283f1de17ea3fd59f39602e94610ad88f0e66995221ea948fcbbb0",
+    "intervals.jsonl.gz": "fb54f630653dd1f44475dcec4263407ac99893223221c5dd5ff6a7cfcae31ada",
+    "analysis.json": "7f5d4e13e2e343126391f6d8ed99b724d2b13f640849638478f01a66b63e1691"
+  }
+}

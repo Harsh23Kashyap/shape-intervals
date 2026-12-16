@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "independent_Cholesky_refits": 20,
+  "predictions_checked": 15360,
+  "intervals_checked": 61440,
+  "run_summaries_checked": 320,
+  "geometry_summaries_checked": 2400,
+  "primary_all10_splits_checked": true,
+  "source_model_or_calibration_imported": false,
+  "cdf_curves_checked": 60,
+  "point_RMSE_checked": 20
+}

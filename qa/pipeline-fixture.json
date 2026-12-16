@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "authored_full_pipeline_fits": 20,
+  "authored_intervals_checked": 61440,
+  "authored_independent_refits": 20,
+  "cdf_curves_checked": 60,
+  "rehashed_corrupt_interval_rejected": true,
+  "released_source_rows_or_outcomes_used": false
+}

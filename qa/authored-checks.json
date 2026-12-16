@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "authored_training_rows": 48,
+  "independent_Cholesky_and_predictions_checked": true,
+  "cdf_ties_inverse_and_tail_cases_checked": true,
+  "conformal_integer_rank117_of128_checked": true,
+  "unweighted90_interval_score_2_and22_checked": true,
+  "elapsed_seconds": 0.00283941700035939,
+  "released_dataset_model_or_calibration_outcomes_computed": false
+}

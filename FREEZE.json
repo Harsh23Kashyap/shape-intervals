@@ -1,0 +1,26 @@
+{
+  "frozen_utc": "2026-12-16T04:31:46.753388+00:00",
+  "released_data_model_or_calibration_outcomes_computed": false,
+  "files": {
+    "PROTOCOL.md": "9b4033df43c95113eb7374be55535f5df67cee497f65ce58e39309e28aab7833",
+    "SOURCE_INTAKE.json": "f12aa3d4c4e421995da980bf0352e3c7b4acb59c9a5532b944dbaaee60b3936b",
+    "SOURCE_READING.md": "4a0a7112fbc79d2340b55828d36eb5a28946a5ab8e9ab0cab39895247486a5cf",
+    "DATA_INTAKE.json": "c4dae9b19bb126e64b826f7e799929358b63479194094cb6b879d8f34d90d6e6",
+    "DATA_ATTRIBUTION.md": "54ab9663b111a6ceb7cccb6023c7a6d53caceb07f15da7044b4da5064b48a5c7",
+    "data.json": "1e12b3a27406b3418d9edeaac62b5b7152dc06d984015320ff173a8a1856c16d",
+    "SPLITS.json": "5bf8038dd85cef48a83d83aeef130c24b2da1c75b9d5fc555d8868d09fa69119",
+    "prepare_splits.py": "a3d86d9b33f5ef9f0c0792cb23a06bb91264500b84b46c73001988d04d0de6de",
+    "verify_data_intake.py": "5fbbb2269079a752160e8b75bc4a8761ae3e175d219673f17c5413b09b8bf276",
+    "model.py": "fa6cbfd1da58369a36f7338c594c587df30767340386dffac511d8899c3d0c80",
+    "calibration.py": "5da5050dc80cf62cb21c894f527d77a33c2f5fa150cc23ca3d1f0faa1c94d223",
+    "independent_model.py": "3748570965f7dbc03d46c2c4901a0f1214a3a838e36d51d09e45474c3b443f97",
+    "aggregate.py": "06515dca4bb376da7b2c2c9daca718bc66cbc01d3f8acb44050187b181c7c0ff",
+    "study.py": "23d124d5a33509bc4811cd5da38e92305c8458c2cd8fbd3078e8a54b1d56cce1",
+    "verify.py": "2a66352e52f841fbebde8a8871508206d1b59a78d6c94ac520a3d23eedd7f609",
+    "authored_checks.py": "4f86970b2b71d5f8e0005b3ad7412fb311ea7153095614079540fa8e28087b48",
+    "pipeline_fixture.py": "f0014c82c9c49b745f783c3b926b27a7f31295a56f5fb186bf318b4b83bb7ca9",
+    "qa/data-intake-check.json": "8d55ee5cd0665ea3e8193c115efc12ae54fe6fcfa81e8c252ace9276caec45eb",
+    "qa/authored-checks.json": "9562b0c0cae9fe71040ab6f23c955a00eb01aec37d5e9edd90c23047b8837a54",
+    "qa/pipeline-fixture.json": "66b6fa432240db1d0d8d3d842cc03edcdf2caf0680016800a5615b99bef37efe"
+  }
+}

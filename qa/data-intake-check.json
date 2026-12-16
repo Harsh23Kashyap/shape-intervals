@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "numeric_rows_checked": 768,
+  "numeric_cells_checked": 7680,
+  "method": "Independent zip/XML reader; openpyxl not imported",
+  "model_or_calibration_outcomes_used": false
+}

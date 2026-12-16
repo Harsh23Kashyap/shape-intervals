@@ -1,0 +1,18 @@
+{
+  "source_url": "https://archive.ics.uci.edu/static/public/242/energy+efficiency.zip",
+  "dataset_page": "https://archive.ics.uci.edu/dataset/242/energy+efficiency",
+  "citation": "Tsanas, A. and Xifara, A. (2012). Energy Efficiency. UCI Machine Learning Repository. DOI10.24432/C51307",
+  "license": "CC BY4.0 per official dataset page",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "dataset_is_simulated_building_designs_not_observed_meter_readings": true,
+  "units": "Official variable table leaves units blank; use dataset units without inventing kWh",
+  "raw_zip_sha256": "499441eee27929a4b00417f58fd8c63c9cc14b8a71520cd0dd27fcb626738351",
+  "raw_xlsx_sha256": "0089fcffc1415e41e2ff63730cca5280efe54fc43d722dfde1b0aaa808e35dc4",
+  "parsed_data_sha256": "1e12b3a27406b3418d9edeaac62b5b7152dc06d984015320ff173a8a1856c16d",
+  "rows": 768,
+  "features": 8,
+  "pure_blank_rows_ignored": 528,
+  "parser": "openpyxl3.1.5",
+  "changes": "Parsed numeric cells, retained original Excel row indices and both outcomes; no value imputation or outcome normalization at intake",
+  "model_or_calibration_outcomes_computed": false
+}

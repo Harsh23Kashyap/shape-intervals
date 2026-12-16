@@ -1,0 +1,33 @@
+{
+  "files": {
+    "DATA_ATTRIBUTION.md": "54ab9663b111a6ceb7cccb6023c7a6d53caceb07f15da7044b4da5064b48a5c7",
+    "DATA_INTAKE.json": "c4dae9b19bb126e64b826f7e799929358b63479194094cb6b879d8f34d90d6e6",
+    "FINDINGS.md": "6b8bd4dfcc89aae6d0481ea0b9cdb239b03d99a58d1447b5f9d0be7d2a768db5",
+    "FREEZE.json": "cc0e5fae5bb5b4a4125c08931903896f76a4a0df196a3d3f27930c2c9f906145",
+    "PROTOCOL.md": "9b4033df43c95113eb7374be55535f5df67cee497f65ce58e39309e28aab7833",
+    "SOURCE_INTAKE.json": "f12aa3d4c4e421995da980bf0352e3c7b4acb59c9a5532b944dbaaee60b3936b",
+    "SOURCE_READING.md": "4a0a7112fbc79d2340b55828d36eb5a28946a5ab8e9ab0cab39895247486a5cf",
+    "SPLITS.json": "5bf8038dd85cef48a83d83aeef130c24b2da1c75b9d5fc555d8868d09fa69119",
+    "aggregate.py": "06515dca4bb376da7b2c2c9daca718bc66cbc01d3f8acb44050187b181c7c0ff",
+    "authored_checks.py": "4f86970b2b71d5f8e0005b3ad7412fb311ea7153095614079540fa8e28087b48",
+    "calibration.py": "5da5050dc80cf62cb21c894f527d77a33c2f5fa150cc23ca3d1f0faa1c94d223",
+    "data.json": "1e12b3a27406b3418d9edeaac62b5b7152dc06d984015320ff173a8a1856c16d",
+    "first-results/analysis.json": "7f5d4e13e2e343126391f6d8ed99b724d2b13f640849638478f01a66b63e1691",
+    "first-results/independent-validation.json": "840ffd689a9502c94ef3fd7e15fd4ecd356ab8202e09881215b05ea015017fbc",
+    "first-results/intervals.jsonl.gz": "fb54f630653dd1f44475dcec4263407ac99893223221c5dd5ff6a7cfcae31ada",
+    "first-results/runs.json": "2255553da2283f1de17ea3fd59f39602e94610ad88f0e66995221ea948fcbbb0",
+    "first-results/started.json": "085e07b48389d1e26f6d3913efe128b654b00b451d99b0edba296c976d569eed",
+    "first-results/terminal.json": "adb6bed6a45bdce14d29bfb9c0d99043b5d653dc3dfb1d4cf5139c7bf0a19be2",
+    "independent_model.py": "3748570965f7dbc03d46c2c4901a0f1214a3a838e36d51d09e45474c3b443f97",
+    "model.py": "fa6cbfd1da58369a36f7338c594c587df30767340386dffac511d8899c3d0c80",
+    "pipeline_fixture.py": "f0014c82c9c49b745f783c3b926b27a7f31295a56f5fb186bf318b4b83bb7ca9",
+    "prepare_splits.py": "a3d86d9b33f5ef9f0c0792cb23a06bb91264500b84b46c73001988d04d0de6de",
+    "qa/authored-checks.json": "9562b0c0cae9fe71040ab6f23c955a00eb01aec37d5e9edd90c23047b8837a54",
+    "qa/data-intake-check.json": "8d55ee5cd0665ea3e8193c115efc12ae54fe6fcfa81e8c252ace9276caec45eb",
+    "qa/pipeline-fixture.json": "66b6fa432240db1d0d8d3d842cc03edcdf2caf0680016800a5615b99bef37efe",
+    "qa/postrun-arithmetic.json": "53d56503b0aa6b7490a47b6658b5aba37f7405eb652ecac09cde8e7a7cf2354f",
+    "study.py": "23d124d5a33509bc4811cd5da38e92305c8458c2cd8fbd3078e8a54b1d56cce1",
+    "verify.py": "2a66352e52f841fbebde8a8871508206d1b59a78d6c94ac520a3d23eedd7f609",
+    "verify_data_intake.py": "5fbbb2269079a752160e8b75bc4a8761ae3e175d219673f17c5413b09b8bf276"
+  }
+}

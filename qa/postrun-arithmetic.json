@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "primary_mean_from_Decimal45": "18.3338083082763303065",
+  "primary_lower_higher_ties": [
+    3,
+    7,
+    0
+  ],
+  "coverage90": {
+    "row/raw_gaussian": {
+      "covered": 1615,
+      "appearances": 1920
+    },
+    "row/training_cdf": {
+      "covered": 1704,
+      "appearances": 1920
+    },
+    "row/heldout_cdf": {
+      "covered": 1700,
+      "appearances": 1920
+    },
+    "row/split_conformal": {
+      "covered": 1716,
+      "appearances": 1920
+    },
+    "geometry/raw_gaussian": {
+      "covered": 1226,
+      "appearances": 1920
+    },
+    "geometry/training_cdf": {
+      "covered": 1225,
+      "appearances": 1920
+    },
+    "geometry/heldout_cdf": {
+      "covered": 581,
+      "appearances": 1920
+    },
+    "geometry/split_conformal": {
+      "covered": 1348,
+      "appearances": 1920
+    }
+  },
+  "scope": "Repeated test-design appearances, not distinct new buildings or independent population samples"
+}

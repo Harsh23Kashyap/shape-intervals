@@ -1,0 +1,61 @@
+{
+  "name": "Stefano Ermon",
+  "checked": "2026-12-16",
+  "role": "Associate Professor, Stanford CS; personal site agrees with official role heading",
+  "official_source": "https://www.cs.stanford.edu/people/stefano-ermon",
+  "personal_source": "https://cs.stanford.edu/~ermon/",
+  "role_note": "Official body retains stale Assistant Professor phrasing; heading and personal current description sayAssociate. No availability inferred.",
+  "original294_matches": [],
+  "prior182_matches": [],
+  "paper": "https://proceedings.mlr.press/v80/kuleshov18a/kuleshov18a.pdf",
+  "paper_sha256": "dc7bc28854f68e29a36232bbdd4779d246c5e18e45dcf8e445f7f6810668c10b",
+  "paper_full_read": true,
+  "paper_layout_lines": 687,
+  "new_mail_sent": false,
+  "paper_text_read_to_EOF": true,
+  "reading_ranges": [
+    [
+      1,
+      145
+    ],
+    [
+      146,
+      280
+    ],
+    [
+      281,
+      420
+    ],
+    [
+      421,
+      555
+    ],
+    [
+      556,
+      687
+    ]
+  ],
+  "paper_pages": 9,
+  "figures_visually_inspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "tables_visually_inspected": [
+    1,
+    2
+  ],
+  "algorithm1_visually_inspected": true,
+  "visual_pages": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+  ],
+  "author_code_search": "Focused paper-title/GitHub search found student tutorials, not an identified author implementation; no claim none exists."
+}
