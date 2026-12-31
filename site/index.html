@@ -461,4 +461,20 @@ document.getElementById('editor-area').addEventListener('keydown', function(e) {
 });
 document.getElementById('editor-area').addEventListener('input', updateLineNumbers);
 document.getElementById('editor-area').addEventListener('scroll', function() { document.getElementById('editor-lines').scrollTop = this.scrollTop; });
-</script><button id="page-tools" aria-expanded="false" aria-controls="ui-toolbar" title="Page tools"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="19" cy="12" r="2" fill="currentColor"/></svg><span class="sr-only">Page tools</span></button><script src="presentation.js"></script></body></html>
+</script><button id="page-tools" aria-expanded="false" aria-controls="ui-toolbar" title="Page tools"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="19" cy="12" r="2" fill="currentColor"/></svg><span class="sr-only">Page tools</span></button><script src="presentation.js"></script>
+<script id="study-horizontal-scroll">
+document.addEventListener('keydown', (event) => {
+  const region = event.target;
+  if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey
+      || (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight')) return;
+  if (!(region instanceof HTMLElement)
+      || !region.matches(":is(.table-wrap)[tabindex=\"0\"]")
+      || region.scrollWidth <= region.clientWidth + 1) return;
+
+  const previous = region.scrollLeft;
+  const step = Math.max(40, Math.floor(region.clientWidth / 4));
+  region.scrollBy({left: event.key === 'ArrowRight' ? step : -step, behavior: 'instant'});
+  if (region.scrollLeft !== previous) event.preventDefault();
+});
+</script>
+</body></html>
