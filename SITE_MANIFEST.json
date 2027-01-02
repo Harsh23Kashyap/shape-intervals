@@ -1,9 +1,9 @@
 {
   "files": {
     "DATA_ATTRIBUTION.txt": "54ab9663b111a6ceb7cccb6023c7a6d53caceb07f15da7044b4da5064b48a5c7",
-    "app.js": "36a66f23c43a0115986b73adf896a2b3525b132df2dfd16e07e16fca8f910114",
+    "app.js": "46fdb96dad00005609f1f3bf54fc7ca51bf27180337aca62671b50537206e5ed",
     "evidence.json": "61d055adb0cd25e008c043163d7c65d40c13abe64420b708755150e7150dfa98",
-    "index.html": "f930bcd8050ec6ee90eeee27b3a94bfe8aaa6843ba0e66b3efa028504ba9a07f",
+    "index.html": "cfdb16102c96c594c73a0d132e0d853a577248879d48529ea9256406f7219ea4",
     "integrity.js": "6f1b66ad80fa16611deb72218e9a64af819235b1bd6170faeb1abc14d2fd31eb",
     "presentation.js": "f49641658329df7f3e39d4cc18bb6de6db9314e47247a678c3ff6499be2f45f1",
     "runs/20261216-geometry.json": "6b063da1dbacf7b288f199c5bcb13a097023f6fb6a51bb7643327e59f22159de",
@@ -26,6 +26,6 @@
     "runs/20261224-row.json": "b049a1cb1265bdf9ab75a661fcc68dcea5cf205cb62e80a0402ef4f0b99861d9",
     "runs/20261225-geometry.json": "e002745b48d8e6d5c286ba6d442ec8cfbda959c41eec0475bde8f0b36c5521f2",
     "runs/20261225-row.json": "57e6af05dd13f21c35d78a830ec170b63e9c41a5d038b6cee0e92ba3758efd00",
-    "style.css": "9d33142dc6f5a2774d1b892e4e5e431994923e29d0a3b6d2b4462264640bbce6"
+    "style.css": "2af5bd6419b5f351034f5d4d264db477c6c0d8d3be23f55a2d2c4260e35a99f9"
   }
 }
