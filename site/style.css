@@ -7,3 +7,22 @@ h1,h2{overflow-wrap:anywhere}.intro>*,.coverage-opening>*,.section-head>*{min-wi
   .filters select, .case-picker select { min-height: 1.65em; }
   .filters select:focus-visible, .case-picker select:focus-visible { outline-offset: -3px; }
 }
+
+#phone-primary { display: none; }
+
+@media (max-width: 40rem) {
+  #primary-chart { display: none; }
+  #phone-primary { display: block; font-size: 0.875rem; }
+  #phone-primary ul { display: grid; gap: 0.625rem; list-style: none; padding: 0; }
+  #phone-primary li { display: grid; grid-template-columns: 1fr auto; gap: 0.25rem; }
+  #phone-primary strong { font-variant-numeric: tabular-nums; }
+  .paired-track {
+    grid-column: 1 / -1;
+    height: 0.625rem;
+    position: relative;
+    background: linear-gradient(to right, transparent 49.8%, currentColor 49.8% 50.2%, transparent 50.2%);
+  }
+  .paired-track span { height: 100%; position: absolute; }
+  .paired-track .negative { background: #45614b; }
+  .paired-track .positive { background: #94524b; }
+}
